@@ -1,0 +1,15 @@
+{
+  "name": "Tiny",
+  "width": 3,
+  "height": 3,
+  "budget": 100000,
+  "map": [".^.", ".H.", "..."],
+  "units": [
+    {"id": "d1", "type": "DIESEL", "x": 0, "y": 0,
+     "pmin": 10, "pmax": 100, "fuel": 0.5, "co2": 1.0, "start": 20},
+    {"id": "v1", "type": "LOAD", "x": 1, "y": 1, "category": "village", "scale": 0.05}
+  ],
+  "sites": [
+    {"id": "s1", "x": 2, "y": 0, "allowed": ["PV"]}
+  ]
+}
