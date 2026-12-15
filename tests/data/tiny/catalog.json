@@ -1,0 +1,6 @@
+{
+  "items": [
+    {"id": "pv50", "type": "PV", "size": 50, "capex": 50000, "life": 25},
+    {"id": "pv100", "type": "PV", "size": 100, "capex": 200000, "life": 25}
+  ]
+}
